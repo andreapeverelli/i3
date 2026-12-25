@@ -194,3 +194,9 @@ bindsym $mod+F1 exec google-chrome-stable
 bindsym $mod+F2 exec pcmanfm
 bindsym $mod+F3 exec qalculate-gtk
 
+# Select area
+bindsym Print exec flameshot gui
+# Fullscreen screenshot (save automatically)
+bindsym Shift+Print exec flameshot full -p ~/Pictures
+# Fullscreen screenshot (clipboard)
+bindsym Ctrl+Print exec flameshot full -c
